@@ -13,12 +13,10 @@ GitHub only shows a README on your profile when the repo **name matches your use
 
 ## 2. Push these files
 
-From this folder (`Desktop\github-profile`):
+This folder is already a git repo with one commit, so you only need a remote:
 
 ```bash
-git init -b main
-git add .
-git commit -m "feat: dot-art profile README"
+cd "C:\Users\LENOVO LOQ\Desktop\github-profile"
 git remote add origin https://github.com/Abhiman-Theekshana/Abhiman-Theekshana.git
 git push -u origin main
 ```
@@ -27,11 +25,14 @@ If `git push` asks for a password, use a Personal Access Token instead
 (GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens,
 scope: `Contents: Read and write` on this repo).
 
-Or with the GitHub CLI, after `gh auth login`:
+Or let the GitHub CLI create the repo and push in one go, after `gh auth login`:
 
 ```bash
 gh repo create Abhiman-Theekshana --public --source=. --remote=origin --push
 ```
+
+Want to see how the page will look before pushing? Open `build/readme-preview.html`
+in a browser (it's the real markdown rendered by GitHub, with GitHub-ish styling).
 
 ## 3. Turn on the snake
 
