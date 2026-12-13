@@ -1,0 +1,10 @@
+# local render previews
+build/
+
+# OS noise
+Thumbs.db
+.DS_Store
+
+# python cache
+__pycache__/
+*.pyc
