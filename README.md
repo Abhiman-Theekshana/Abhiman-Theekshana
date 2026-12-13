@@ -37,10 +37,10 @@
  */
 const abhiman = {
   role:      "Software Engineer @ Inivos",
-  based:     "Sri Lanka 🇱🇰",
+  based:     "Sri Lanka",
   focus:     ["Computer Vision", "Flutter apps", "Full-stack web", "3D on the web"],
   languages: ["Dart", "Python", "TypeScript", "HTML", "CSS"],
-  building:  "PothSawiya — a book sharing platform 📚",
+  building:  "PothSawiya - a book sharing platform",
   learning:  "deploying CV models that survive real-world crowds",
   funFact:   "I taught a YOLO model to count a crowd before I could count my own commits",
   motto:     "Live !",
