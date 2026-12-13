@@ -29,49 +29,6 @@
   <img src="assets/dot-divider.svg" alt="" width="100%" />
 </div>
 
-## `$ whoami`
-
-```ts
-/**
- * Live ! — that's the whole motto.
- */
-const abhiman = {
-  role:      "Software Engineer @ Inivos",
-  based:     "Sri Lanka",
-  focus:     ["Computer Vision", "Flutter apps", "Full-stack web", "3D on the web"],
-  languages: ["Dart", "Python", "TypeScript", "HTML", "CSS"],
-  building:  "PothSawiya - a book sharing platform",
-  learning:  "deploying CV models that survive real-world crowds",
-  funFact:   "I taught a YOLO model to count a crowd before I could count my own commits",
-  motto:     "Live !",
-} as const;
-```
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔭 What I'm up to**
-- Building real-time crowd detection with YOLO
-- Designing a book-sharing platform, end to end
-- Making 3D websites that don't melt the GPU
-
-</td>
-<td width="50%" valign="top">
-
-**🧩 How I work**
-- Prototype fast, then refactor honestly
-- Ship small, learn from real users
-- If it can be measured, it can be improved
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-  <img src="assets/dot-divider.svg" alt="" width="100%" />
-</div>
-
 ## `$ ls ./stack`
 
 <div align="center">
@@ -113,7 +70,7 @@ const abhiman = {
 
 <div align="center">
   <a href="https://github.com/Abhiman-Theekshana">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhiman-Theekshana&show_icons=true&include_all_commits=true&hide=prs,contribs&rank_icon=github&border_radius=16&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d" alt="GitHub stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhiman-Theekshana&show_icons=true&hide=prs,contribs&rank_icon=github&border_radius=16&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=21262d" alt="GitHub stats" />
   </a>
   <a href="https://github.com/Abhiman-Theekshana?tab=repositories">
     <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhiman-Theekshana&layout=compact&langs_count=8&border_radius=16&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=21262d" alt="Top languages" />
